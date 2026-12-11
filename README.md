@@ -15,6 +15,8 @@ But running from an IDE would be no fun! You can also be a terminal wizard:
 - Run `mvn dependency:copy-dependencies -DoutputDirectory=target/lib -DincludeScope=runtime`<br>This copies the dependencies into `target/lib` folder.
 - Run `java -cp "target/lib/*" src/main/java/nl/jqno/annotationscript/demo/<demofile>.java`<br>This compiles and runs the demo.
 
+![screenshot of running the AnnotationScript FizzBuzz demo](screenshot.png)
+
 ## A brief tutorial
 
 A top-level expression may look like this:
