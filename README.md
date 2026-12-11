@@ -8,7 +8,9 @@ Read why I built this ridiculous thing [on my blog](https://jqno.nl/post/2021/01
 
 ## Running the demos from the command line
 
-The easiest way to run the demos if from the IDE, but that would be no fun. Using Java 22 or higher, you can do this instead:
+AnnotationScript requires Java 25 to run. The easiest way to run the demos is from an IDE.
+
+But running from an IDE would be no fun! You can also be a terminal wizard:
 
 - Run `mvn dependency:copy-dependencies -DoutputDirectory=target/lib -DincludeScope=runtime`<br>This copies the dependencies into `target/lib` folder.
 - Run `java -cp "target/lib/*" src/main/java/nl/jqno/annotationscript/demo/<demofile>.java`<br>This compiles and runs the demo.
@@ -121,7 +123,7 @@ class If {}
 @Zero("cond"),
 @Zero(list={@One(">"), @One("x"), @One("0")}),
 @Zero("positive")
-@Zero(list={@One("&lt;"), @One("x"), @One("0")})
+@Zero(list={@One("<"), @One("x"), @One("0")})
 @Zero("negative")
 @Zero("else")
 @Zero("zero")
